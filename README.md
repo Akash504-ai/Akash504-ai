@@ -24,7 +24,7 @@ some cool projects i've contributed to:
 
 some pretty cool stuff happened along the way too.
 
-one of the Mastra co-founders reached out to me on Discord and gifted me their AI Agent Engineering book. got invited by a few founders to contribute to their codebases as well.
+one of the [Mastra](https://mastra.ai/) co-founders reached out to me on Discord and gifted me their AI Agent Engineering book. got invited by a few founders to contribute to their codebases as well.
 
 also found and responsibly reported a security vulnerability in PostHog. they fixed it, sent me some store credit, and now i own a PostHog t-shirt lol.
 
